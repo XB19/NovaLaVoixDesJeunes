@@ -58,7 +58,7 @@ const EQUIPE = [
   },
   {
     photo: '/equipe/collaboratrice.jpg',
-    nom: 'TSEVI Dorcasse',
+    nom: 'TCHEVI Ayawa Dorcas',
     role: 'Co-porteuse du projet',
     desc: "Co-porteuse de NOVA. Organisation, repérage des talents et animation des contenus.",
   },
