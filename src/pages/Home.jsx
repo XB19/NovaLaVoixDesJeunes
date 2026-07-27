@@ -346,23 +346,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* LES INITIATEURS */}
-      <section className="section" id="equipe">
-        <div className="container">
-          <Reveal>
-            <h2>Les initiateurs du projet</h2>
-            <p className="section-sub">
-              Des jeunes engagés, au service des talents de leur génération.
-            </p>
-          </Reveal>
-          <div className="team">
-            {EQUIPE.map((m, i) => (
-              <TeamCard key={m.role} membre={m} delay={i * 140} />
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA FINAL */}
       <section className="cta-banner">
         <div className="container center">
