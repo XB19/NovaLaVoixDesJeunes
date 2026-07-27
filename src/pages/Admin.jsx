@@ -204,7 +204,6 @@ function Dashboard({ session }) {
           d.nom_complet.toLowerCase().includes(q) ||
           d.ville.toLowerCase().includes(q) ||
           d.categorie.toLowerCase().includes(q) ||
-          (d.cdej ?? '').toLowerCase().includes(q) ||
           d.telephone.includes(q),
       )
     }
@@ -266,7 +265,7 @@ function Dashboard({ session }) {
             <Search size={17} />
             <input
               className="admin-search"
-              placeholder="Rechercher (nom, ville, CDEJ, téléphone…)"
+              placeholder="Rechercher (nom, ville, téléphone…)"
               value={recherche}
               onChange={(e) => setRecherche(e.target.value)}
             />
@@ -302,7 +301,6 @@ function Dashboard({ session }) {
                     <MapPin size={14} />
                     <span>
                       {d.ville}
-                      {d.membre_cdej && d.cdej ? ` · CDEJ ${d.cdej}` : ''}
                       {' · '}
                       {formatDate(d.created_at)}
                     </span>

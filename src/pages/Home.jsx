@@ -155,8 +155,8 @@ export default function Home() {
               d'être <span className="accent">vu.</span>
             </h1>
             <p className="anim anim-d3">
-              NOVA met en lumière les jeunes talents des CDEJ et des
-              communautés : musique, art, entrepreneuriat, technique… Fais ta
+              NOVA met en lumière les jeunes talents des communautés :
+              musique, art, entrepreneuriat, technique… Fais ta
               demande, on vient te filmer, et ton histoire inspire des milliers
               de jeunes.
             </p>
@@ -229,7 +229,7 @@ export default function Home() {
                 <h3>On te contacte</h3>
                 <p>
                   L'équipe NOVA étudie ta demande, te contacte et organise le
-                  tournage près de chez toi ou dans ton CDEJ.
+                  tournage près de chez toi.
                 </p>
               </div>
             </Reveal>

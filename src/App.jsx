@@ -78,7 +78,7 @@ export default function App() {
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} NOVA — La Voix des Jeunes · CDEJ TG0905</span>
+          <span>© {new Date().getFullYear()} NOVA — La Voix des Jeunes</span>
         </div>
       </footer>
     </>

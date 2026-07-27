@@ -21,8 +21,6 @@ const INITIAL = {
   telephone: '',
   email: '',
   ville: '',
-  membre_cdej: 'non',
-  cdej: '',
   categorie: '',
   description: '',
   lien: '',
@@ -58,8 +56,6 @@ export default function Postuler() {
       telephone: form.telephone.trim(),
       email: form.email.trim() || null,
       ville: form.ville.trim(),
-      membre_cdej: form.membre_cdej === 'oui',
-      cdej: form.cdej.trim() || null,
       categorie: form.categorie,
       description: form.description.trim(),
       lien: form.lien.trim() || null,
@@ -176,36 +172,16 @@ export default function Postuler() {
               />
             </label>
           </div>
-          <div className="grid-2">
-            <label>
-              Ville / Quartier <span className="req">*</span>
-              <input
-                name="ville"
-                value={form.ville}
-                onChange={set}
-                required
-                placeholder="Ex : Lomé, Agoè"
-              />
-            </label>
-            <label>
-              Es-tu inscrit(e) dans un CDEJ ? <span className="req">*</span>
-              <select name="membre_cdej" value={form.membre_cdej} onChange={set}>
-                <option value="non">Non</option>
-                <option value="oui">Oui</option>
-              </select>
-            </label>
-          </div>
-          {form.membre_cdej === 'oui' && (
-            <label>
-              Nom ou numéro de ton CDEJ
-              <input
-                name="cdej"
-                value={form.cdej}
-                onChange={set}
-                placeholder="Ex : TG0905"
-              />
-            </label>
-          )}
+          <label>
+            Ville / Quartier <span className="req">*</span>
+            <input
+              name="ville"
+              value={form.ville}
+              onChange={set}
+              required
+              placeholder="Ex : Lomé, Agoè"
+            />
+          </label>
 
           <h3 className="form-group-title">
             <Star size={18} /> Ton talent

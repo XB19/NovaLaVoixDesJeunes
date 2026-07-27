@@ -1,7 +1,7 @@
 # NOVA — La Voix des Jeunes 🎤
 
-Site web officiel du projet **NOVA La Voix des Jeunes** (CDEJ TG0905).
-Il permet aux jeunes talents des CDEJ et des communautés de **faire une demande
+Site web officiel du projet **NOVA La Voix des Jeunes**.
+Il permet aux jeunes talents des communautés de **faire une demande
 d'identification** en ligne, enregistrée dans une base de données Supabase.
 
 Construit avec **React (Vite)** + **Supabase**, design inspiré du site officiel de TikTok.

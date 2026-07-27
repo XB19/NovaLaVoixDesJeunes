@@ -11,8 +11,6 @@ create table if not exists public.demandes (
   telephone text not null,
   email text,
   ville text not null,
-  membre_cdej boolean not null default false,
-  cdej text,
   categorie text not null,
   description text not null,
   lien text,
